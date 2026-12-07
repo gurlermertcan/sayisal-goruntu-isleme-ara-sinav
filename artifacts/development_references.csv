@@ -1,0 +1,16 @@
+filename,group,reference,positive_ids,note
+t014.tif,development,23,1;2;3;4;5;6;8;9;10;15;16;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t015.tif,development,23,1;2;3;4;5;6;8;9;10;15;16;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t040.tif,development,24,1;2;3;4;5;6;8;9;10;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t046.tif,development,24,1;2;3;4;5;6;8;9;10;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t066.tif,development,21,1;2;3;4;5;6;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t069.tif,development,21,1;2;3;4;5;6;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t071.tif,development,21,1;2;3;4;5;6;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t086.tif,development,21,1;2;3;4;5;6;15;18;22;24;25;26;27;28;29;30;31;32;33;34;35,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t087.tif,development,21,1;2;3;4;5;6;15;18;22;24;25;26;27;28;29;30;31;32;33;34;35,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t091.tif,development,20,1;2;3;4;5;6;15;18;22;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t002.tif,validation,23,1;2;3;4;5;6;8;9;10;15;16;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t023.tif,validation,24,1;2;3;4;5;6;8;9;10;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t031.tif,validation,24,1;2;3;4;5;6;8;9;10;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t055.tif,validation,21,1;2;3;4;5;6;15;18;22;23;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir
+t080.tif,validation,20,1;2;3;4;5;6;15;18;22;24;25;26;27;28;29;30;31;32;33;34,TRA kimlik sayısı; piksel segmentasyon gerçeği değildir

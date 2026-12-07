@@ -1,0 +1,17 @@
+data/
+reports/figures/
+reports/pdf/
+reports/.mpl_cache/
+artifacts/refactor/
+artifacts/github_lock_receipt.json
+__pycache__/
+.ipynb_checkpoints/
+.venv*/
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.zip
+*.npz

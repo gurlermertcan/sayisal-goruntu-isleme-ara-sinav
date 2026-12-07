@@ -1,0 +1,19 @@
+{
+  "verified_lock_commit": "38733545b578e9f28b87b9896a2329405417ec9a",
+  "reference_access_started_at": "2026-11-29T19:08:57.560929+00:00",
+  "state": "completed",
+  "note": "Bu kayıt yeni bir kilitle sıfırlanamaz.",
+  "publication_verification": {
+    "origin": "https://github.com/gurlermertcan/sayisal-goruntu-254327025.git",
+    "branch_ref": "refs/heads/main",
+    "branch_endpoint": "https://api.github.com/repos/gurlermertcan/sayisal-goruntu-254327025/git/ref/heads/main",
+    "commit_endpoint": "https://api.github.com/repos/gurlermertcan/sayisal-goruntu-254327025/git/commits/38733545b578e9f28b87b9896a2329405417ec9a",
+    "branch_status": 200,
+    "commit_status": 200,
+    "head": "38733545b578e9f28b87b9896a2329405417ec9a",
+    "commit": "38733545b578e9f28b87b9896a2329405417ec9a",
+    "tree": "07bd8845420a33901e3c1031542346d549af6dd7",
+    "parents": [],
+    "checked_at": "2026-11-29T19:08:54.101Z"
+  }
+}

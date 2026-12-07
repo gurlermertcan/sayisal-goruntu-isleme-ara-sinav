@@ -1,0 +1,68 @@
+{
+  "seed": 29051,
+  "baseline": {
+    "intensity": "original",
+    "percentiles": [
+      1,
+      99.5
+    ],
+    "clahe_kernel": 64,
+    "clip_limit": 0.01,
+    "filter": "none",
+    "filter_size": 3,
+    "sigma": 1.0,
+    "segmentation": "otsu",
+    "threshold": 0.25,
+    "block_size": 101,
+    "offset": -0.02,
+    "morphology": [],
+    "morph_size": 3,
+    "fill_holes": false,
+    "min_area": 80,
+    "watershed": false,
+    "peak_distance": 12,
+    "id": "E01",
+    "parent": null,
+    "change": "Sabit baseline; alan=80 piksel"
+  },
+  "final": {
+    "intensity": "stretch",
+    "percentiles": [
+      1,
+      99.5
+    ],
+    "clahe_kernel": 64,
+    "clip_limit": 0.01,
+    "filter": "sharpen",
+    "filter_size": 3,
+    "sigma": 1.0,
+    "segmentation": "otsu",
+    "threshold": 0.25,
+    "block_size": 101,
+    "offset": -0.02,
+    "morphology": [],
+    "morph_size": 3,
+    "fill_holes": false,
+    "min_area": 80,
+    "watershed": false,
+    "peak_distance": 12,
+    "id": "E10",
+    "parent": "E04",
+    "change": "Konvolüsyonla keskinleştirme"
+  },
+  "candidates": [
+    "E10",
+    "E12",
+    "E26"
+  ],
+  "timing": {
+    "unit": "ms",
+    "repeats": 3,
+    "statistic": "median per frame, mean across frames",
+    "warmup": 1,
+    "disk_io": false,
+    "scope": "normalization through cell count",
+    "opencv_threads": 1
+  },
+  "selection_rule": "validation MAE, RMSE, mean time, complexity"
+}

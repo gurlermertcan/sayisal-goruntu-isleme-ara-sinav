@@ -1,0 +1,32 @@
+{
+  "state": "completed_publication_snapshot",
+  "seed": 29051,
+  "original_experiment": {
+    "repository": "https://github.com/gurlermertcan/sayisal-goruntu-254327025",
+    "lock_commit": "38733545b578e9f28b87b9896a2329405417ec9a",
+    "results_commit": "8858b8645e8ab38fa14a494b604d4be2bdea246b"
+  },
+  "sha256": {
+    "artifacts/development_references.csv": "3e327755d33b657148fab928b440441ec03426624d168f9ac3165b4fa29144b7",
+    "artifacts/experiment_configs.json": "4bc6959c1ae8689b1f8bb3193d5cf62cc30f3fdb1d9f23ea4a7e0ef10c98d5ca",
+    "artifacts/experiments.csv": "ad342e5d916e99dfb1ea1dd619fadcb67de6d6129712b7d796cff0fecff76cc8",
+    "artifacts/final_pipeline.json": "0b880a75f97838617e1da49310c59e21df36815827412e77d5322b33be44e17e",
+    "artifacts/image_statistics.csv": "cb407e9cb2302b3bc39168cd009eacb312ec0d2c51566da97c24aed870057864",
+    "artifacts/selected_frames.csv": "c47219be6d58d8648b43f51ef1feec3b59dff840153e21ddac3dc84fe44b4127",
+    "artifacts/test_evaluation_audit.json": "263ed9d77ef34a40e206d9e473e58835260c9e7e1b4b622b5cd453830274c356",
+    "artifacts/test_metrics.csv": "d0839e5c7e7f98db0a93f0f24bf9d205a2ba6be9949d91f492dc1ba7f930245c",
+    "artifacts/test_predictions_locked.csv": "d7af839266dfc0d252b9020139f36f5ea7d800d12b0be3b31f243b1eb1d63e9a",
+    "artifacts/test_results.csv": "197a8ba6f7f3c1f78f5da42ec3f218db79110e2505b92f2245512835369d27d4",
+    "artifacts/validation_results.csv": "eff2265c8e510bcdc97ac4b66c7ce5ea9caf4283fe192810aeff02a0db69812f",
+    "main.ipynb": "ea9f6d6ed050a9ade6ae4491ce18f05d038bab160c196cf46ba983aab5779134",
+    "requirements.txt": "c47a32240340f48f13e063d4cc0013f64d4477ce5ef5eb4f386996cd0fb14f50",
+    "src/Data.py": "5f16638c99e1d914cf41ee9160e90342a23cdeacf40104fc6a7370b39af1ae36",
+    "src/Evaluation.py": "84ea5c687440636089bfa2e0bb8dc0b11d65c23a3db63aae7b187e9f6b5af36e",
+    "src/Experiments.py": "22b5249e8f7e135ac76876288a40ac03f9472998855b0f5413a60a841ac65bc4",
+    "src/Morphology.py": "56d4940ab1e2c0b5c64ae77a3801514b6c51ca1ca46b29cb17b560df56f61008",
+    "src/Preprocessing.py": "8f2bbc9ec40169c80e7bd5c6933641b89c1f3f779df35846e1b053f68a94e853",
+    "src/Segmentation.py": "295844cc556845a5e37016fc2c4f5ac111cb45c2e5cfbe718c60a89ca7d0ea90",
+    "src/Visualization.py": "8b18abda92b449baea76f6f3f2eb5420b7c6ab63d6fe732a481e730dc16ae580",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
